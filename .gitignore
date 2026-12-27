@@ -1,0 +1,4 @@
+node_modules/
+src/config/.dev.env
+src/config/.prod.env
+.DS_Store
